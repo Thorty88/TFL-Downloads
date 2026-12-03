@@ -4,7 +4,7 @@ TFL verwaltet Filamentrollen und Lagerplätze lokal unter Windows 11 x64. Die Ob
 
 ## Windows-Testversion 0.1.3
 
-Sobald der Testdownload verfügbar ist, findest du **TFL-Setup.exe** unter [Releases](https://github.com/Thorty88/TFL-Downloads/releases).
+[**TFL-Setup.exe herunterladen**](https://github.com/Thorty88/TFL-Downloads/releases/download/v0.1.3-test/TFL-Setup.exe) · [Testrelease ansehen](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.3-test)
 
 ### Neu in 0.1.3
 
