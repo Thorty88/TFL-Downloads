@@ -21,6 +21,10 @@ Unter [Issues](https://github.com/Thorty88/TFL-Downloads/issues) kannst du öffe
 
 Neue Meldungen erhalten eine Eingangsbestätigung. Bearbeitungsbeginn und Abschluss werden im Issue kommentiert. Wenn ein Update einen gemeldeten Fehler behebt, verlinken die Versionshinweise die zugehörige öffentliche Issue-Nummer.
 
+## Handbuch zur kommenden Version 0.1.4
+
+[Deutsch](docs/Handbuch.md) · [English](docs/Manual.md)
+
 ## Screenshots
 
 ### Hell
