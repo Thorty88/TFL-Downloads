@@ -2,18 +2,22 @@
 
 TFL verwaltet Filamentrollen und Lagerplätze lokal unter Windows 11 x64. Die Oberfläche ist auf Deutsch und Englisch verfügbar.
 
-## Windows-Testversion 0.1.3
+## Downloads für Windows 11 x64
 
-[**TFL-Setup.exe herunterladen**](https://github.com/Thorty88/TFL-Downloads/releases/download/v0.1.3-test/TFL-Setup.exe) · [Testrelease ansehen](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.3-test)
+| Kanal | Version | Download |
+| --- | --- | --- |
+| **Beta** · Neue Funktionen ausprobieren | **0.1.4** | [TFL-Setup.exe herunterladen](https://github.com/Thorty88/TFL-Downloads/releases/download/v0.1.4-beta/TFL-Setup.exe) · [Versionshinweise](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.4-beta) |
+| **Stable** · Für den regulären Einsatz freigegeben | Erste Freigabe steht aus | |
 
-### Neu in 0.1.3
+### Neu in 0.1.4 Beta
 
-- Sortierbarer Bestand mit wählbaren Spalten und Farbvorschauen für Filamente.
-- Achtstellige Rollennummern, lokale Profile und Lagerjournal.
-- Neues Logo, Metallic-Lila und offline lesbare Versionshinweise.
-- Experimentelle, lesende AMS-Ansicht und offene Aufgaben zur Einlagerung und Rollenzuordnung.
+- Spaltenbreiten im Bestand anpassen und speichern.
+- Lagerplätze in Serie anlegen und gruppiert auswählen.
+- Fehler direkt aus TFL melden, auf Wunsch mit Screenshot und Diagnoseprotokoll.
 
-Neuinstallation, Deinstallation und Upgrade von 0.1.2 wurden auf einem Windows-Testrechner automatisiert geprüft. Die AMS-Anbindung wird noch am H2S geprüft. Die öffentliche Updatequelle ist noch nicht eingerichtet.
+Für das Upgrade von 0.1.3 bitte einmal den oben verlinkten Installer starten. Neuinstallation, Upgrade und Deinstallation wurden unter Windows automatisiert geprüft. Der Praxistest der experimentellen AMS-Anbindung am H2S steht aus.
+
+[Alle Veröffentlichungen](https://github.com/Thorty88/TFL-Downloads/releases)
 
 ## Fehler melden und mitdiskutieren
 
@@ -21,7 +25,7 @@ Unter [Issues](https://github.com/Thorty88/TFL-Downloads/issues) kannst du öffe
 
 Neue Meldungen erhalten eine Eingangsbestätigung. Bearbeitungsbeginn und Abschluss werden im Issue kommentiert. Wenn ein Update einen gemeldeten Fehler behebt, verlinken die Versionshinweise die zugehörige öffentliche Issue-Nummer.
 
-## Handbuch zur kommenden Version 0.1.4
+## Handbuch für 0.1.4 Beta
 
 [Deutsch](docs/Handbuch.md) · [English](docs/Manual.md)
 
