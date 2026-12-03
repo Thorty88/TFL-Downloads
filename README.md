@@ -15,6 +15,12 @@ TFL verwaltet Filamentrollen und Lagerplätze lokal unter Windows 11 x64. Die Ob
 
 Neuinstallation, Deinstallation und Upgrade von 0.1.2 wurden auf einem Windows-Testrechner automatisiert geprüft. Die AMS-Anbindung wird noch am H2S geprüft. Die öffentliche Updatequelle ist noch nicht eingerichtet.
 
+## Fehler melden und mitdiskutieren
+
+Unter [Issues](https://github.com/Thorty88/TFL-Downloads/issues) kannst du öffentliche Meldungen lesen, selbst einen Fehler melden oder bei einer bestehenden Meldung antworten. Persönliche Angaben, Zugangscodes und vertrauliche Protokolle gehören nicht in öffentliche Beiträge.
+
+Neue Meldungen erhalten eine Eingangsbestätigung. Bearbeitungsbeginn und Abschluss werden im Issue kommentiert. Wenn ein Update einen gemeldeten Fehler behebt, verlinken die Versionshinweise die zugehörige öffentliche Issue-Nummer.
+
 ## Screenshots
 
 ### Hell
