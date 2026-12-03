@@ -1,0 +1,40 @@
+name: Issue feedback
+on:
+  issues:
+    types: [opened, labeled, closed]
+permissions:
+  issues: write
+  contents: read
+jobs:
+  feedback:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Acknowledge and report status
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          action=$(jq -r '.action' "$GITHUB_EVENT_PATH")
+          number=$(jq -r '.issue.number' "$GITHUB_EVENT_PATH")
+          label=$(jq -r '.label.name // ""' "$GITHUB_EVENT_PATH")
+          case "$action:$label" in
+            opened:)
+              gh label create 'Status: Offen' --color 'EDEDED' --repo "$GITHUB_REPOSITORY" --force
+              gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --add-label 'Status: Offen'
+              message='Danke für deine Meldung! Sie ist eingegangen und wird gesichtet. Rückfragen und Statusupdates erscheinen hier.'
+              ;;
+            'labeled:Status: In Arbeit')
+              gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --remove-label 'Status: Offen'
+              message='Dieses Issue ist jetzt in Bearbeitung. Sobald es abgeschlossen ist, folgt hier eine Rückmeldung.'
+              ;;
+            closed:)
+              reason=$(jq -r '.issue.state_reason // ""' "$GITHUB_EVENT_PATH")
+              if [[ "$reason" == not_planned ]]; then
+                message='Dieses Issue wurde als nicht geplant geschlossen. Danke für deine Rückmeldung.'
+              else
+                message='Dieses Issue wurde abgeschlossen. Wenn die Änderung Teil eines Updates ist, wird dieses Issue in den Versionshinweisen verlinkt. Danke fürs Melden!'
+              fi
+              ;;
+            *) exit 0 ;;
+          esac
+          gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body "$message"
