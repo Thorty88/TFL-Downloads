@@ -6,18 +6,15 @@ TFL verwaltet Filamentrollen und Lagerplätze lokal unter Windows 11 x64. Die Ob
 
 | Kanal | Version | Download |
 | --- | --- | --- |
-| **Beta** · Neue Funktionen ausprobieren | **0.1.6** | [TFL-Setup.exe herunterladen](https://github.com/Thorty88/TFL-Downloads/releases/download/v0.1.6-beta/TFL-Setup.exe) · [Versionshinweise](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.6-beta) |
+| **Beta** · Neue Funktionen ausprobieren | **0.1.7** | [TFL-Setup.exe herunterladen](https://github.com/Thorty88/TFL-Downloads/releases/download/v0.1.7-beta/TFL-Setup.exe) · [Versionshinweise](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.7-beta) |
 | **Stable** · Für den regulären Einsatz freigegeben | Erste Freigabe steht aus | |
 
-## Öffentlicher Betatest 0.1.6
+## Öffentliche Beta 0.1.7
 
-Der Meldedienst läuft unter seiner bisherigen Adresse mit einem aus C# erzeugten Cloudflare-Worker. Installierte Versionen verwenden ihn sofort.
+Das Windows-Setup enthält die bebilderte Offline-Anleitung, dauerhaft speicherbare AMS-Verbindungen mit gezieltem Löschen, die Standortanzeige im Wareneingang, einstellbare Fachkapazitäten und Serienvorschläge sowie die aktualisierten Arbeitszeitprofile und Journalfilter. Vor dem Download zeigt die App die Versionshinweise.
 
-Die Beta ist über **Einstellungen → Über TFL** erhältlich. Vor dem Download zeigt das Updatefenster die Änderungen. Nach der Installation sollte unten links **0.1.6** stehen. Die Rückmeldung zum Upgrade von 0.1.5 und zum AMS-Erhalt am Drucker steht aus.
+[Setup und ausführliche Versionshinweise](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.7-beta)
 
-Neu sind einzeln lesbare Hilfekapitel, Lagerplatzserien mit Namensvorschau, der überarbeitete Druckkostenrechner und die freiwillige Namenszeile in Fehlerberichten.
-
-[Download und vollständige Versionshinweise](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.6-beta)
 
 [Alle Veröffentlichungen](https://github.com/Thorty88/TFL-Downloads/releases)
 
@@ -27,7 +24,7 @@ Unter [Issues](https://github.com/Thorty88/TFL-Downloads/issues) kannst du öffe
 
 Neue Meldungen erhalten eine Eingangsbestätigung. Bearbeitungsbeginn und Abschluss werden im Issue kommentiert. Wenn ein Update einen gemeldeten Fehler behebt, verlinken die Versionshinweise die zugehörige öffentliche Issue-Nummer.
 
-## Handbuch für 0.1.4 Beta
+## Handbuch für 0.1.7 Beta
 
 [Deutsch](docs/Handbuch.md) · [English](docs/Manual.md)
 
