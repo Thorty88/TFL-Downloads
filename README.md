@@ -6,19 +6,16 @@ TFL verwaltet Filamentrollen und Lagerplätze lokal unter Windows 11 x64. Die Ob
 
 | Kanal | Version | Download |
 | --- | --- | --- |
-| **Beta** · Neue Funktionen ausprobieren | **0.1.5** | [TFL-Setup.exe herunterladen](https://github.com/Thorty88/TFL-Downloads/releases/download/v0.1.5-beta/TFL-Setup.exe) · [Versionshinweise](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.5-beta) |
+| **Beta** · Neue Funktionen ausprobieren | **0.1.6** | [TFL-Setup.exe herunterladen](https://github.com/Thorty88/TFL-Downloads/releases/download/v0.1.6-beta/TFL-Setup.exe) · [Versionshinweise](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.6-beta) |
 | **Stable** · Für den regulären Einsatz freigegeben | Erste Freigabe steht aus | |
 
-### Update von 0.1.4 auf 0.1.5
+## Öffentlicher Betatest 0.1.6
 
-Öffne **Einstellungen → Über TFL**, prüfe auf Updates und wähle **Herunterladen** und anschließend **Installieren und neu starten**. Nach dem Neustart steht unten links **0.1.5**. Das reparierte Setup wurde auf diesem Upgradeweg getestet. Wer noch 0.1.3 nutzt, startet einmal das oben verlinkte Setup.
+Die Beta ist über **Einstellungen → Über TFL** erhältlich. Vor dem Download zeigt das Updatefenster die Änderungen. Nach der Installation sollte unten links **0.1.6** stehen. Die Rückmeldung zum Upgrade von 0.1.5 und zum AMS-Erhalt am Drucker steht aus.
 
-### Was die 0.1.5 Beta bietet
+Neu sind einzeln lesbare Hilfekapitel, Lagerplatzserien mit Namensvorschau, der überarbeitete Druckkostenrechner und die freiwillige Namenszeile in Fehlerberichten.
 
-- Die AMS-Ansicht kennzeichnet leere Slots und geschätzte Restmengen. Der Verbindungsdialog fragt zuerst nach IP-Adresse und LAN-Zugangscode. Der Hardwaretest am H2S steht noch aus.
-- Beim Anlegen einer Lagerplatzserie zeigt die Vorschau die geplanten Plätze an. Bereits vorhandene Fachnummern werden erkannt.
-- Im Bestand lassen sich Spaltenbreiten durch Ziehen an der Trennlinie anpassen. Beim nächsten Start stellt TFL Fenstergröße und Position wieder her.
-- In der Offline-Anleitung springt die Kapitelauswahl zum gewünschten Abschnitt.
+[Download und vollständige Versionshinweise](https://github.com/Thorty88/TFL-Downloads/releases/tag/v0.1.6-beta)
 
 [Alle Veröffentlichungen](https://github.com/Thorty88/TFL-Downloads/releases)
 
