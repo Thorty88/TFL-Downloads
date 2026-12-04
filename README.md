@@ -11,6 +11,8 @@ TFL verwaltet Filamentrollen und Lagerplätze lokal unter Windows 11 x64. Die Ob
 
 ## Öffentlicher Betatest 0.1.6
 
+Der Meldedienst läuft unter seiner bisherigen Adresse mit einem aus C# erzeugten Cloudflare-Worker. Installierte Versionen verwenden ihn sofort.
+
 Die Beta ist über **Einstellungen → Über TFL** erhältlich. Vor dem Download zeigt das Updatefenster die Änderungen. Nach der Installation sollte unten links **0.1.6** stehen. Die Rückmeldung zum Upgrade von 0.1.5 und zum AMS-Erhalt am Drucker steht aus.
 
 Neu sind einzeln lesbare Hilfekapitel, Lagerplatzserien mit Namensvorschau, der überarbeitete Druckkostenrechner und die freiwillige Namenszeile in Fehlerberichten.
@@ -38,3 +40,4 @@ Neue Meldungen erhalten eine Eingangsbestätigung. Bearbeitungsbeginn und Abschl
 ### Dunkel
 
 ![TFL-Bestand im dunklen Design](screenshots/bestand-dunkel.png)
+
